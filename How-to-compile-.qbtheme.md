@@ -8,7 +8,7 @@ And install (Take time). Turn off the Internet and run `qt-opens
 ource-windows-~~.exe` to avoid account registration (Currently possible).
 
 2. Download the ZIP (green button) of this Theme. Extract ZIP.<br>
-Rename `src\stylesheet~~.qss` to `src\stylesheet.qss`. Rename only one file of your choice.
+Rename `src\stylesheet~~.qss` to `src\stylesheet.qss`, Rename `src\config~~.json` to `src\config.json` . Rename only one file of your choice.
 
 3. `qss` is a file similar to HTML `css`. I do not know well. If you want to change it, search it yourself and try it yourself.
 
