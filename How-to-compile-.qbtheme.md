@@ -12,7 +12,8 @@ Rename files of your choice. Rename `src\stylesheet~~.qss` to `src\stylesheet.qs
 
 3. `qss` is a file similar to HTML `css`. I do not know well. If you want to change it, search it yourself and try it yourself.
 
-- [Qt Style Sheets Reference](https://doc.qt.io/qt-5/stylesheet-reference.html)
+- [Qt Style Sheets Reference - qt6](https://doc.qt.io/qt-6/stylesheet-reference.html)
+- [Qt Style Sheets Reference - qt5](https://doc.qt.io/qt-5/stylesheet-reference.html)
 
 4. Compile `resources.qrc` by Qt rcc. Using the command line. Please adjust the arguments to your environment.
 
