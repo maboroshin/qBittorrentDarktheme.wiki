@@ -1,0 +1,27 @@
+
+
+{| class="wikitable sortable"<!--sortable doesn't work-->
+|+ Themes and updates<br>(Confirmation Date: 2024-01-28)
+!Date!!Theme
+|-
+|2020-04-28||FoxInFlame/[https://github.com/FoxInFlame/legacy-qBittorrent legacy-qBittorrent]
+|-
+|2021-09-18||jagannatharjun/[https://github.com/jagannatharjun/qbt-theme qbt-theme]
+|-
+|2021-09-19||maboroshin/[https://github.com/maboroshin/qBittorrentDarktheme qBittorrentDarktheme]
+|-
+|2023-08-05||gitlab.com/[https://gitlab.com/qbittorrent-black-theme/client qbittorrent-black-theme/client]
+|-
+|2021-06-21||MahdiMirzade//tree/main/.config/[https://github.com/MahdiMirzade/Dotfiles/tree/main/.config/qbittorrent qbittorrent]
+|-
+|2022-12-12||dracula/[https://github.com/dracula/qbittorrent qbittorrent]
+|-
+|2023-08-03||Bluewave2/[https://github.com/Bluewave2/legacy-4.3.8-qBittorrent legacy-4.3.8-qBittorrent]
+|-
+|2023-01-27||catppuccin/[https://github.com/catppuccin/qbittorrent qbittorrent]
+|-
+|2023-12-18||witalihirsch/[https://github.com/witalihirsch/qBitTorrent-fluent-theme qBitTorrent-fluent-theme]
+|}
+*List from: [https://github.com/qbittorrent/qBittorrent/wiki/List-of-known-qBittorrent-themes List of known qBittorrent themes] (qBittorrent, update: 2023-06-29)
+*Note: dracula is last date of updated theme, not readme.
+
