@@ -1,4 +1,24 @@
+'''qbtheme pros'''<br>
+* Introducing the first real dark theme. This was really desired.
 
+'''qbtheme cons'''<br>
+* Breaking backward compatibility, such as changing icon names.
+* Unclear which value to change. It takes hours to change the color of one part. As a result, it may conclude that changes are not possible.
+** Many are unable to create a theme. Not even the color value can be changed.
+
+{|
+|+ Major changes involving theme functions
+!Date!!Version|
+|-
+|2020-03-24||4.2.2||Enabled to change the text color of the transfer list<!--Added qbtheme feature-->
+|-
+|2020-10-29||4.3.0||[https://github.com/maboroshin/qBittorrentDarktheme/issues/16 String becomes invisible issue]<br>[https://github.com/maboroshin/qBittorrentDarktheme/issues/5 Waiting for release 4.3.0]
+|-
+|2022-11-27||4.5.0||[https://github.com/maboroshin/qBittorrentDarktheme/issues/22 37 icons renamed]
+|-
+|2023-10-22||4.6.0||[https://github.com/maboroshin/qBittorrentDarktheme/issues/42 New UI Theme Configuration feature]
+|}
+* See also [https://github.com/maboroshin/qBittorrentDarktheme/issues/3 Unknown issue]
 
 {| class="wikitable sortable"<!--sortable doesn't work-->
 |+ Themes and updates<br>(Confirmation Date: 2024-01-28)
