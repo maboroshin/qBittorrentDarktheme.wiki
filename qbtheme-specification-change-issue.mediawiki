@@ -2,7 +2,8 @@
 * Introducing the first real dark theme. This was really desired.
 
 '''qbtheme cons'''<br>
-* Breaking backward compatibility, such as changing icon names.
+* A summary of the changes to the theme specifications has not been announced. Also not easy to find out.
+* Breaking backward compatibility, such as changing icon names. 4/9 of the following themes are displaying icons incorrectly.
 * Unclear which value to change. It takes hours to change the color of one part. As a result, it may conclude that changes are not possible.
 ** Many are unable to create a theme. Not even the color value can be changed.
 
