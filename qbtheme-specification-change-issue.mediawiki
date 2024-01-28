@@ -21,6 +21,8 @@
 |}
 * See also [https://github.com/maboroshin/qBittorrentDarktheme/issues/3 Unknown issue]
 
+===List of Themes===
+
 {| class="wikitable sortable"<!--sortable doesn't work-->
 |+ Themes and updates<br>(Confirmation Date: 2024-01-28)
 !Date!!Theme
