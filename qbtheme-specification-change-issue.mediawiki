@@ -17,6 +17,8 @@
 |-
 |2022-11-27||4.5.0||[https://github.com/maboroshin/qBittorrentDarktheme/issues/22 37 icons renamed], Many colors have been changed, icons have been brightened, and there are many opponents. Existing theme needs modification.
 |-
+|2023-01-14|| ||[https://github.com/qbittorrent/qBittorrent/pull/18214 Announced the end of support for qbtheme, and new theme editor feature]. The significance of creating qbtheme is reduced.
+|-
 |2023-10-22||4.6.0||Not qbtheme, [https://github.com/maboroshin/qBittorrentDarktheme/issues/42 New UI Theme Configuration feature]. There is a complaint about the default color. But people can easily change it themselves, Excluding specifications that are fixed as a program. 
 |}
 * See also [https://github.com/maboroshin/qBittorrentDarktheme/issues/3 Unknown issue]
