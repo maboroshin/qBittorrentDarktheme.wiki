@@ -112,7 +112,7 @@ icons_original (Original):<br>
 <img width="20" src="https://raw.githubusercontent.com/maboroshin/qBittorrentDarktheme/master/src/icons_original/webui.svg" title="webui.svg">
 <hr>
 
-icons (Converted):<br>
+icons (Converted for dark mode):<br>
 <img width="20" src="https://raw.githubusercontent.com/maboroshin/qBittorrentDarktheme/master/src/icons/application-exit.svg" title="application-exit.svg">
 <img width="20" src="https://raw.githubusercontent.com/maboroshin/qBittorrentDarktheme/master/src/icons/application-rss+xml.svg" title="application-rss+xml.svg">
 <img width="20" src="https://raw.githubusercontent.com/maboroshin/qBittorrentDarktheme/master/src/icons/application-x-mswinurl.svg" title="application-x-mswinurl.svg">
